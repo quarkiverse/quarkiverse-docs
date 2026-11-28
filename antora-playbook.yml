@@ -409,13 +409,13 @@ content:
     - url: https://github.com/quarkiverse/quarkus-qubit
       branches: HEAD
       start_path: docs
+    - url: https://github.com/quarkiverse/quarkus-queryable
+      branches: HEAD
+      start_path: docs
     - url: https://github.com/quarkiverse/quarkus-quinoa
       branches: HEAD
       start_path: docs
     - url: https://github.com/quarkiverse/quarkus-qute-server-pages
-      branches: HEAD
-      start_path: docs
-    - url: https://github.com/quarkiverse/quarkus-queryable
       branches: HEAD
       start_path: docs
     - url: https://github.com/quarkiverse/quarkus-rabbitmq-client.git
