@@ -12,6 +12,9 @@ content:
     - url: https://github.com/quarkiverse/quarkus-ai-rca
       branches: HEAD
       start_path: docs
+    - url: https://github.com/quarkiverse/quarkus-ai-telemetry
+      branches: HEAD
+      start_path: docs
     - url: https://github.com/quarkiverse/quarkus-amazon-alexa
       branches: HEAD
       start_path: docs
@@ -267,9 +270,6 @@ content:
       branches: HEAD
       start_path: docs
     - url: https://github.com/quarkiverse/quarkus-langchain4j
-      branches: HEAD
-      start_path: docs
-    - url: https://github.com/quarkiverse/quarkus-langfuse
       branches: HEAD
       start_path: docs
     - url: https://github.com/quarkiverse/quarkus-logging-json
