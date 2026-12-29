@@ -377,6 +377,9 @@ content:
     - url: https://github.com/quarkiverse/quarkus-operator-sdk
       branches: HEAD
       start_path: docs
+    - url: https://github.com/quarkiverse/quarkus-oracle-cloud
+      branches: HEAD
+      start_path: docs
     - url: https://github.com/quarkiverse/quarkus-oras
       branches: [HEAD, 0.8.x]
       version:
